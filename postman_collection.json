@@ -1,0 +1,73 @@
+{
+  "info": {
+    "name": "Codomax Week 3 - Student Management REST API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health Check (Verify MySQL)",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/health"
+      }
+    },
+    {
+      "name": "Register Student",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Priya Ramesh\",\n  \"rollNumber\": \"211425104099\",\n  \"email\": \"priya.r@college.edu\",\n  \"phone\": \"9876543210\",\n  \"department\": \"Computer Science\",\n  \"academicYear\": \"3rd Year\",\n  \"cgpa\": 8.75\n}"
+        },
+        "url": "{{baseUrl}}/api/students"
+      }
+    },
+    {
+      "name": "Get All Students",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/students"
+      }
+    },
+    {
+      "name": "Search Students",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/students?search=Santhosh"
+      }
+    },
+    {
+      "name": "Get Student By ID",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/students/1"
+      }
+    },
+    {
+      "name": "Update Student",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Priya Ramesh\",\n  \"rollNumber\": \"211425104099\",\n  \"email\": \"priya.r@college.edu\",\n  \"phone\": \"9876543210\",\n  \"department\": \"AI & Data Science\",\n  \"academicYear\": \"4th Year\",\n  \"cgpa\": 9.10\n}"
+        },
+        "url": "{{baseUrl}}/api/students/1"
+      }
+    },
+    {
+      "name": "Delete Student",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/students/1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "week-3-student-management-api",
+  "version": "1.0.0",
+  "description": "Student Management REST API built with Node.js, Express.js, and MySQL",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.12.0"
+  }
+}
